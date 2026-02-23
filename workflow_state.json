@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "animal_image_agent": {
+      "agent_id": "699c656e600ae54fea781df4",
+      "name": "Animal Image Agent",
+      "has_image_output": true
+    }
+  }
+}

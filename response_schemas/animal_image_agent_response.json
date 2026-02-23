@@ -1,0 +1,26 @@
+{
+  "agent_name": "Animal Image Agent",
+  "agent_id": "699c656e600ae54fea781df4",
+  "description": "Takes an animal name (with optional descriptive context) from the user, constructs an illustrated/cartoon-style image prompt, and generates a creative AI image of the animal.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "animal_name": "string",
+    "description": "string",
+    "style": "string"
+  },
+  "example_response": {
+    "animal_name": "The name of the animal that was generated",
+    "description": "A brief description of the generated image",
+    "style": "The art style used for the image"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

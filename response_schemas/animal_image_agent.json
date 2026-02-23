@@ -1,0 +1,50 @@
+{
+  "agent_name": "Animal Image Agent",
+  "agent_id": "699c656e600ae54fea781df4",
+  "agent_type": "image_generator",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AnimalImageResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "animal_name": {
+            "type": "string",
+            "description": "The name of the animal that was generated"
+          },
+          "description": {
+            "type": "string",
+            "description": "A brief description of the generated image"
+          },
+          "style": {
+            "type": "string",
+            "description": "The art style used for the image"
+          }
+        },
+        "required": ["animal_name", "description", "style"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "response_schema": {
+    "animal_name": "string",
+    "description": "string",
+    "style": "string"
+  },
+  "example_response": {
+    "animal_name": "The name of the animal that was generated",
+    "description": "A brief description of the generated image",
+    "style": "The art style used for the image"
+  },
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
